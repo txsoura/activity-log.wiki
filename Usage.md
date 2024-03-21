@@ -1,0 +1,1 @@
+ > Let's suppose that you have an `user` model 
